@@ -1,0 +1,141 @@
+/* ==========================================
+   BR30 Web Services
+   Premium PG Global Styles
+========================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: transparent;
+}
+
+input,
+textarea,
+select {
+  user-select: text;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+/* Theme Changes */
+:root {
+  --bg: #031018;
+  --surface: #071a24;
+  --surface-2: #0d2a36;
+
+  --primary: #22d3ee;
+  --secondary: #0ea5e9;
+
+  --black: #000000;
+
+  --card: #071a24;
+  --card-soft: #0d2a36;
+
+  --text: #ffffff;
+  --muted: #c7eaf2;
+
+  --border: rgba(34, 211, 238, 0.22);
+
+  --container: 1280px;
+
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.55);
+
+  --transition: 0.35s ease;
+}
+
+section {
+  position: relative;
+}
+
+.container {
+  width: min(92%, var(--container));
+  margin-inline: auto;
+}
+
+::selection {
+  background: #22d3ee;
+  color: #000000;
+}
+
+::-webkit-scrollbar-track {
+  background: #031018;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #22d3ee, #0ea5e9);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #67e8f9, #38bdf8);
+}
